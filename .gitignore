@@ -1,0 +1,23 @@
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+*.[bB][iI][nN]
+*.[cC][uU][eE]
+*.[iI][sS][oO]
+*.[cC][hH][dD]
+*.img
+*.mdf
+*.mds
+*.CPK
+*.cpk
+*.sav
+*.bkr
+*.bcr
+*.brm
+*.srm
+*.state*
+*.xdelta
+*.zip
+*.7z
+Solo Crisis English/
