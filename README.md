@@ -2,7 +2,9 @@
 
 **Sega Saturn · ソロ・クライシス · Quintet, 1998**
 
-[**Download RC1 (ZIP)**](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0-rc1/Solo-Crisis-English-v1.0-rc1.zip) · [Release and checksums](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/tag/v1.0-rc1) · [Getting started](GETTING_STARTED.md) · [Report a problem](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/issues/new/choose)
+[**Download RC1 (ZIP)**](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0-rc1/Solo-Crisis-English-v1.0-rc1.zip) · [**English manual (PDF)**](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0-rc1/Solo-Crisis-English-Manual.pdf)
+
+[Release and checksums](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/tag/v1.0-rc1) · [Getting started](GETTING_STARTED.md) · [Report a problem](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/issues/new/choose)
 
 Build a village on one side of the world and listen to the monsters beneath it. The same patch of land can hold your house above and an enemy below. Learn their language and you can hear their plans before they strike.
 
