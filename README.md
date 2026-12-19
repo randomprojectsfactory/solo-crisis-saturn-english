@@ -2,7 +2,7 @@
 
 **Sega Saturn · ソロ・クライシス · Quintet, 1998**
 
-[**Download RC1 (ZIP)**](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0-rc1/Solo-Crisis-English-v1.0-rc1.zip) · [**English manual (PDF)**](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0-rc1/Solo-Crisis-English-Manual.pdf)
+[**Download RC1 (ZIP)**](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0-rc1/Solo-Crisis-English-v1.0-rc1.zip) · [**English manual (PDF)** Thanks Pip!](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0-rc1/Solo-Crisis-English-Manual.pdf)
 
 [Release and checksums](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/tag/v1.0-rc1) · [Getting started](GETTING_STARTED.md) · [Report a problem](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/issues/new/choose)
 
