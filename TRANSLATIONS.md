@@ -2,7 +2,7 @@
 
 > **Spoilers for the full game.** This reference includes recruitment scenes, the Word Book and the solutions to monster messages.
 
-These 608 entries pair the Japanese game text with the English release candidate (v1.0-rc1, playtest 3.0.4). Each number identifies one entry, even when the same text appears in several stages. The opening, title artwork and two text files on the disc have their own sections.
+These 608 entries pair the Japanese game text with the final English release (v1.0, identical to RC1 and playtest 3.0.4). Each number identifies one entry, even when the same text appears in several stages. The opening, title artwork and two text files on the disc have their own sections.
 
 Line breaks follow each language separately. The game fills in `%s` with a character or device name and `%d` or `%Hd` with a number. In 040, the English patch uses `%Hd` for the block count, just as it does in 048.
 

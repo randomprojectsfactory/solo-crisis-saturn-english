@@ -1,10 +1,10 @@
-# Testing Solo Crisis English · RC1
+# Testing Solo Crisis English · v1.0 Final
 
-The public patch reconstructs playtest **3.0.4**. The [install guide](INSTALL.md#sha-256) identifies the exact data track. If you already have that track, you have the same game as RC1.
+**v1.0 Final and RC1 are identical.** Both reconstruct playtest **3.0.4**. The [install guide](INSTALL.md#sha-256) identifies the exact data track.
 
 ## Where it was played
 
-- **Sega Saturn with Satiator** · Hardware playtesting of the English project covered the opening, gameplay, interface and land-grant sequence. This was done across playtest builds. We welcome reports from longer campaigns on RC1.
+- **Sega Saturn with Satiator** · Hardware playtesting of the English project covered the opening, gameplay, interface and land-grant sequence. This was done across playtest builds. We welcome reports from longer campaigns.
 - **Beetle Saturn** · The final checks used the verified 3.0.4 image. The screenshots in the README come directly from this run.
 
 ## Release checks

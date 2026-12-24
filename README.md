@@ -2,15 +2,17 @@
 
 **Sega Saturn · ソロ・クライシス · Quintet, 1998**
 
-[**Download RC1 (ZIP)**](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0-rc1/Solo-Crisis-English-v1.0-rc1.zip) · [**English manual (PDF)**](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0-rc1/Solo-Crisis-English-Manual.pdf) · [**English strategy guide (PDF)**](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0-rc1/Solo-Crisis-English-Guide.pdf)
+[**Download v1.0 Final (ZIP)**](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0/Solo-Crisis-English-v1.0.zip) · [**English manual (PDF)**](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0/Solo-Crisis-English-Manual.pdf) · [**English strategy guide (PDF)**](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0/Solo-Crisis-English-Guide.pdf)
 
-[Release and checksums](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/tag/v1.0-rc1) · [Getting started](GETTING_STARTED.md) · [Report a problem](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/issues/new/choose)
+[Release and checksums](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/tag/v1.0) · [Getting started](GETTING_STARTED.md) · [Report a problem](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/issues/new/choose)
+
+**Already using RC1? No update needed.** Nothing in the game has changed since RC1. The ZIP and standalone patch are byte-for-byte identical to RC1. The folder, files and notes inside the ZIP still refer to `v1.0-rc1`. Leave the filenames as they are.
 
 Build a village on one side of the world and listen to the monsters beneath it. The same patch of land can hold your house above and an enemy below. Learn their language and you can hear their plans before they strike.
 
 This unofficial English translation covers the opening film, menus, tutorial, recruitment scenes and monster dialogue. The Word Book keeps the original symbol puzzle. You still have to work out what the monsters are saying.
 
-**v1.0-rc1** is the first public release candidate, built from playtest 3.0.4. If no issues surface in the first week, this build may become the final release. You need your own Japanese **1M** disc dump.
+You need your own Japanese **1M** disc dump.
 
 ## Screenshots
 
@@ -26,7 +28,7 @@ All six screenshots are unedited frames captured in Beetle Saturn running the En
 
 ## Apply the patch
 
-1. Download and extract **[Solo-Crisis-English-v1.0-rc1.zip](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0-rc1/Solo-Crisis-English-v1.0-rc1.zip)**. The automatic GitHub source archives omit the patch.
+1. Download and extract **[Solo-Crisis-English-v1.0.zip](https://github.com/randomprojectsfactory/solo-crisis-saturn-english/releases/download/v1.0/Solo-Crisis-English-v1.0.zip)**. The automatic GitHub source archives omit the patch.
 2. Install [Python 3.9 or newer](https://www.python.org/downloads/) and [xdelta3](https://github.com/jmacd/xdelta/releases). Make sure you can run `xdelta3` from a terminal.
 3. Open a terminal in the extracted folder. Use the command for your system, replacing the example path with the folder containing your original BIN and CUE files.
 
